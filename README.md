@@ -1,6 +1,30 @@
-# DevFolio
+<h1 align="center">DevFolio</h1>
 
-DevFolio is a polished, responsive personal developer profile made for the **GDG App Development Team — Week 1 and Week 2 assignments**. It uses beginner-friendly Flutter and Dart concepts while still presenting a portfolio-quality interface.
+<p align="center">
+  A responsive Flutter developer portfolio built for the <strong>GDG App Development Team — Week 1 and Week 2 assignments</strong>.
+</p>
+
+<p align="center">
+  <strong>Flutter & Dart</strong> · Responsive UI · Light & Dark Themes · Beginner Friendly
+</p>
+
+## App preview
+
+### Light theme
+
+<p align="center">
+  <img src="report/screenshots/devfolio-mobile-home.png" width="360" alt="DevFolio light theme profile screen">
+  <img src="report/screenshots/devfolio-mobile-contact.png" width="360" alt="DevFolio light theme contact screen">
+</p>
+
+### Dark theme
+
+<p align="center">
+  <img src="report/screenshots/devfolio-mobile-home-dark.png" width="360" alt="DevFolio dark theme profile screen">
+  <img src="report/screenshots/devfolio-mobile-contact-dark.png" width="360" alt="DevFolio dark theme contact screen">
+</p>
+
+DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a portfolio-quality interface.
 
 ## What the app includes
 
