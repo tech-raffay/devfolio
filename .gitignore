@@ -1,0 +1,35 @@
+# Flutter and Dart tooling
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Android generated/local files
+android/.gradle/
+android/local.properties
+android/key.properties
+*.jks
+
+# Apple generated files
+ios/Flutter/ephemeral/
+macos/Flutter/ephemeral/
+
+# Miscellaneous
+.DS_Store
+Thumbs.db
+
+# Local report exports and screenshot-only tooling
+report/
+tool/
+
+# Unused draft asset (the app uses avatar_rafay.png)
+assets/images/profile_placeholder.png

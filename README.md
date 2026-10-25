@@ -1,0 +1,98 @@
+# DevFolio
+
+DevFolio is a polished, responsive personal developer profile made for the **GDG App Development Team — Week 1 and Week 2 assignments**. It uses beginner-friendly Flutter and Dart concepts while still presenting a portfolio-quality interface.
+
+## What the app includes
+
+- Editorial warm-white, near-black, and orange visual system
+- Locally bundled Poppins typography for consistent offline rendering
+- Light/dark theme toggle in the `AppBar`
+- Responsive profile hero using Rafay's supplied 3D avatar
+- About, learning progress, skills, contact, and footer sections
+- Animated first load and animated theme icon
+- Email launch button with a clipboard fallback when no email app is available
+- Unit and widget tests
+- Natural examples of every required Week 1 Dart concept
+- Explicit Week 2 layout practice with `Card`, `CircleAvatar`, `Flexible`, and nested responsive widgets
+
+## Run the project
+
+### Fastest option on Windows
+
+Double-click `RUN_WEB.bat` in the project folder. It fetches the packages and opens DevFolio in Chrome. Keep the terminal window open while using the app; press `Ctrl+C` in that window when you want to stop it.
+
+### Terminal option
+
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install) and an Android emulator, physical device, or Chrome.
+2. Open a terminal in this folder.
+3. Fetch packages:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Check available targets:
+
+   ```bash
+   flutter devices
+   ```
+
+5. Run the app:
+
+   ```bash
+   flutter run
+   ```
+
+Useful quality checks:
+
+```bash
+dart format .
+flutter analyze
+flutter test
+```
+
+## Beginner-friendly structure
+
+```text
+lib/
+├── main.dart                         # main(), runApp(), app theme state
+├── data/profile_data.dart            # Editable profile, skills, and contact data
+├── learning/week_one_examples.dart   # Dart variables, operators, decisions, loops
+├── screens/profile_screen.dart       # Scaffold, AppBar, scrollable page layout
+├── theme/app_theme.dart              # Dark/light colors and component themes
+└── widgets/                          # Small reusable page sections
+```
+
+`main.dart` starts the app and stores the theme choice. `ProfileScreen` arranges the page. Each major page section is a small widget, while `profile_data.dart` keeps editable information separate from the design.
+
+## Personalize DevFolio
+
+### Change personal information
+
+Open `lib/data/profile_data.dart` and edit the values inside `rafayProfile`. This includes the name, role, bio, email, location, skills, progress values, and availability.
+
+The current contact email is `raffayakhtar456@gmail.com`. You can replace it at any time in `rafayProfile`.
+
+### Change the profile photo
+
+1. Put a square JPG, PNG, or WebP file in `assets/images/`.
+2. Change `imagePath` inside `rafayProfile`, for example:
+
+   ```dart
+   imagePath: 'assets/images/my_photo.jpg',
+   ```
+
+3. Add the new path under `flutter: assets:` in `pubspec.yaml` (or keep the existing folder entry if you change it to bundle the whole folder).
+4. Run `flutter pub get`, then fully restart the app.
+
+The image is cropped with `BoxFit.cover`, so a centered square portrait works best.
+
+## Assignment notes
+
+- [Week 1 topic mapping](docs/WEEK1_MAPPING.md)
+- [Week 2 widget and layout mapping](docs/WEEK2_MAPPING.md)
+- [Short presentation and viva guide](docs/VIVA_GUIDE.md)
+
+## Dependency choice
+
+The app primarily uses built-in Flutter widgets. The single runtime package, `url_launcher`, is the official Flutter plugin needed to open a `mailto:` link in the user's email application.
