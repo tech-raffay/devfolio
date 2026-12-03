@@ -69,26 +69,26 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
         ],
       ),
       body: IndexedStack(index: _currentIndex, children: pages),
-      bottomNavigationBar: NavigationBar(
+      bottomNavigationBar: BottomNavigationBar(
         key: const Key('main-navigation'),
-        selectedIndex: _currentIndex,
-        onDestinationSelected: (int index) {
+        currentIndex: _currentIndex,
+        onTap: (int index) {
           setState(() => _currentIndex = index);
         },
-        destinations: const <NavigationDestination>[
-          NavigationDestination(
+        items: const <BottomNavigationBarItem>[
+          BottomNavigationBarItem(
             icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home_rounded),
+            activeIcon: Icon(Icons.home_rounded),
             label: 'Home',
           ),
-          NavigationDestination(
+          BottomNavigationBarItem(
             icon: Icon(Icons.person_outline_rounded),
-            selectedIcon: Icon(Icons.person_rounded),
+            activeIcon: Icon(Icons.person_rounded),
             label: 'Profile',
           ),
-          NavigationDestination(
+          BottomNavigationBarItem(
             icon: Icon(Icons.tune_rounded),
-            selectedIcon: Icon(Icons.tune_rounded),
+            activeIcon: Icon(Icons.tune_rounded),
             label: 'Settings',
           ),
         ],

@@ -102,27 +102,21 @@ class AppTheme {
           ),
         ),
       ),
-      navigationBarTheme: NavigationBarThemeData(
-        height: 72,
+      bottomNavigationBarTheme: BottomNavigationBarThemeData(
         elevation: 0,
         backgroundColor: surface,
-        indicatorColor: AppColors.orange.withValues(alpha: 0.16),
-        labelTextStyle: WidgetStateProperty.resolveWith<TextStyle>(
-          (Set<WidgetState> states) => TextStyle(
-            color: states.contains(WidgetState.selected)
-                ? AppColors.orange
-                : (isDark ? const Color(0xFFBDBDBD) : AppColors.muted),
-            fontFamily: 'Poppins',
-            fontSize: 11,
-            fontWeight: FontWeight.w600,
-          ),
+        selectedItemColor: AppColors.orange,
+        unselectedItemColor: isDark ? const Color(0xFFBDBDBD) : AppColors.muted,
+        type: BottomNavigationBarType.fixed,
+        selectedLabelStyle: const TextStyle(
+          fontFamily: 'Poppins',
+          fontSize: 11,
+          fontWeight: FontWeight.w600,
         ),
-        iconTheme: WidgetStateProperty.resolveWith<IconThemeData>(
-          (Set<WidgetState> states) => IconThemeData(
-            color: states.contains(WidgetState.selected)
-                ? AppColors.orange
-                : (isDark ? const Color(0xFFBDBDBD) : AppColors.muted),
-          ),
+        unselectedLabelStyle: const TextStyle(
+          fontFamily: 'Poppins',
+          fontSize: 11,
+          fontWeight: FontWeight.w600,
         ),
       ),
       switchTheme: SwitchThemeData(

@@ -50,7 +50,7 @@ DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a por
 - Explicit Week 2 layout practice with `Card`, `CircleAvatar`, `Flexible`, and nested responsive widgets
 - Week 5 Home, Details, Profile, and Settings screens
 - `Navigator.push()`, `Navigator.pushNamed()`, `Navigator.pop()`, and route data passing
-- Working `NavigationBar` and stateful settings switches
+- Working `BottomNavigationBar` and stateful settings switches
 
 ## Run the project
 

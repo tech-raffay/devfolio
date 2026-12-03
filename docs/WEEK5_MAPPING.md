@@ -14,7 +14,7 @@ DevFolio extends the original portfolio into a complete multi-screen app while k
 | Named routes | `ProjectDetailsScreen.routeName` is registered as `/project-details` |
 | Passing data | A selected `DeveloperProject` is sent through the named route's `arguments` |
 | Receiving data | `ModalRoute.of(context)?.settings.arguments` in `project_details_screen.dart` |
-| Bottom navigation | `NavigationBar` in `main_navigation_screen.dart` switches Home, Profile, and Settings |
+| `BottomNavigationBar` | `BottomNavigationBar` in `main_navigation_screen.dart` switches Home, Profile, and Settings |
 | Stateful UI | The selected tab, theme choice, and Settings switches use `StatefulWidget` and `setState()` |
 | Navigation flow | Home → Project Details → Home, plus persistent Home/Profile/Settings tabs |
 
