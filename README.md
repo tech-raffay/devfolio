@@ -1,11 +1,11 @@
 <h1 align="center">DevFolio</h1>
 
 <p align="center">
-  A responsive, multi-screen Flutter developer portfolio built for the <strong>GDG App Development Team — Weeks 1, 2 and 5</strong>.
+  A responsive Flutter portfolio and product catalog built for the <strong>GDG App Development Team — Weeks 1, 2, 5 and 6</strong>.
 </p>
 
 <p align="center">
-  <strong>Flutter & Dart</strong> · Multi-Screen Navigation · Light & Dark Themes · Beginner Friendly
+  <strong>Flutter & Dart</strong> · Dynamic Product Catalog · Reusable Widgets · Light & Dark Themes
 </p>
 
 ## App preview
@@ -13,25 +13,23 @@
 ### Light theme
 
 <p align="center">
-  <img src="report/screenshots/devfolio-week5-home.png" width="360" alt="DevFolio Week 5 home screen">
-  <img src="report/screenshots/devfolio-week5-details.png" width="360" alt="DevFolio Week 5 project details screen">
+  <img src="report/screenshots/devfolio-week6-grid.png" width="360" alt="DevFolio Week 6 product grid in light mode">
+  <img src="report/screenshots/devfolio-week6-list.png" width="360" alt="DevFolio Week 6 product list in light mode">
 </p>
 
 <p align="center">
-  <img src="report/screenshots/devfolio-week5-profile.png" width="360" alt="DevFolio Week 5 profile screen">
-  <img src="report/screenshots/devfolio-week5-settings.png" width="360" alt="DevFolio Week 5 settings screen">
+  <img src="report/screenshots/devfolio-week6-details.png" width="360" alt="DevFolio Week 6 product details in light mode">
 </p>
 
 ### Dark theme
 
 <p align="center">
-  <img src="report/screenshots/devfolio-week5-home-dark.png" width="360" alt="DevFolio Week 5 dark home screen">
-  <img src="report/screenshots/devfolio-week5-details-dark.png" width="360" alt="DevFolio Week 5 dark project details screen">
+  <img src="report/screenshots/devfolio-week6-grid-dark.png" width="360" alt="DevFolio Week 6 product grid in dark mode">
+  <img src="report/screenshots/devfolio-week6-list-dark.png" width="360" alt="DevFolio Week 6 product list in dark mode">
 </p>
 
 <p align="center">
-  <img src="report/screenshots/devfolio-week5-profile-dark.png" width="360" alt="DevFolio Week 5 dark profile screen">
-  <img src="report/screenshots/devfolio-week5-settings-dark.png" width="360" alt="DevFolio Week 5 dark settings screen">
+  <img src="report/screenshots/devfolio-week6-details-dark.png" width="360" alt="DevFolio Week 6 product details in dark mode">
 </p>
 
 DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a portfolio-quality interface.
@@ -51,6 +49,9 @@ DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a por
 - Week 5 Home, Details, Profile, and Settings screens
 - `Navigator.push()`, `Navigator.pushNamed()`, `Navigator.pop()`, and route data passing
 - Working `BottomNavigationBar` and stateful settings switches
+- Week 6 catalog with product images, names, prices and descriptions
+- Responsive `GridView.builder` and switchable `ListView.builder`
+- Reusable product cards, favorite controls and a dedicated `Product` model
 
 ## Run the project
 
@@ -96,7 +97,11 @@ lib/
 ├── data/profile_data.dart            # Editable profile, skills, and contact data
 ├── learning/week_one_examples.dart   # Dart variables, operators, decisions, loops
 ├── data/project_data.dart            # Project model and sample project list
+├── data/product_data.dart            # Dynamic List<Map> catalog data
+├── models/product.dart               # Reusable Product model class
 ├── screens/main_navigation_screen.dart # App shell and bottom navigation
+├── screens/catalog_screen.dart       # Grid/list catalog and favorites
+├── screens/product_details_screen.dart # Selected product information
 ├── screens/home_screen.dart          # Project list and direct navigation example
 ├── screens/project_details_screen.dart # Named route and received project data
 ├── screens/profile_screen.dart       # Existing scrollable portfolio
@@ -134,6 +139,7 @@ The image is cropped with `BoxFit.cover`, so a centered square portrait works be
 - [Week 1 topic mapping](docs/WEEK1_MAPPING.md)
 - [Week 2 widget and layout mapping](docs/WEEK2_MAPPING.md)
 - [Week 5 navigation mapping](docs/WEEK5_MAPPING.md)
+- [Week 6 lists, grids and reusable widgets mapping](docs/WEEK6_MAPPING.md)
 - [Short presentation and viva guide](docs/VIVA_GUIDE.md)
 
 ## Dependency choice

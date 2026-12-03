@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme/app_theme.dart';
 import '../widgets/app_brand.dart';
-import 'home_screen.dart';
+import 'catalog_screen.dart';
 import 'profile_screen.dart';
 import 'settings_screen.dart';
 
@@ -27,7 +27,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
   @override
   Widget build(BuildContext context) {
     final List<Widget> pages = <Widget>[
-      const HomeScreen(),
+      const CatalogScreen(),
       const ProfileScreen(),
       SettingsScreen(
         isDarkMode: widget.isDarkMode,
@@ -79,7 +79,7 @@ class _MainNavigationScreenState extends State<MainNavigationScreen> {
           BottomNavigationBarItem(
             icon: Icon(Icons.home_outlined),
             activeIcon: Icon(Icons.home_rounded),
-            label: 'Home',
+            label: 'Catalog',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.person_outline_rounded),

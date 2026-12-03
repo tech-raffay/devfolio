@@ -3,48 +3,58 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('Home uses bottom navigation and opens a named details route',
+  testWidgets('Catalog builds a dynamic grid, list and favorite state',
       (WidgetTester tester) async {
     await tester.pumpWidget(const DevFolioApp());
     await tester.pumpAndSettle();
 
-    expect(find.text('Ideas become\ninteractive.'), findsOneWidget);
-    expect(find.text('Selected work'), findsOneWidget);
+    expect(find.text('Tools for better\ncreative work.'), findsOneWidget);
+    expect(find.text('Designed for focus'), findsOneWidget);
     expect(find.byKey(const Key('main-navigation')), findsOneWidget);
-    expect(find.text('Home'), findsOneWidget);
+    expect(find.text('Catalog'), findsOneWidget);
     expect(find.text('Profile'), findsOneWidget);
     expect(find.text('Settings'), findsOneWidget);
+    expect(find.byKey(const Key('product-grid')), findsOneWidget);
+    expect(find.text('4 essentials · 0 favorites'), findsOneWidget);
 
-    await tester.ensureVisible(find.byKey(const Key('project-DevFolio')));
+    final Finder favorite = find.byKey(const Key('favorite-pulse-pro'));
+    await tester.ensureVisible(favorite);
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('project-DevFolio')));
+    await tester.tap(favorite);
     await tester.pumpAndSettle();
+    expect(find.text('4 essentials · 1 favorites'), findsOneWidget);
 
-    expect(find.byKey(const Key('details-project-name')), findsOneWidget);
-    expect(find.text('THE IDEA'), findsOneWidget);
-    expect(find.textContaining('personal profile'), findsOneWidget);
-
-    await tester.ensureVisible(find.byKey(const Key('details-back-button')));
-    await tester.tap(find.byKey(const Key('details-back-button')));
+    final Finder listButton = find.byKey(const Key('show-list'));
+    await tester.ensureVisible(listButton);
     await tester.pumpAndSettle();
-
-    expect(find.text('Selected work'), findsOneWidget);
+    await tester.tap(listButton);
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('product-list')), findsOneWidget);
+    expect(find.byType(ListView), findsWidgets);
   });
 
-  testWidgets('Navigator.push opens the navigation guide and pop returns',
+  testWidgets('Product card passes model data to the named details route',
       (WidgetTester tester) async {
     await tester.pumpWidget(const DevFolioApp());
     await tester.pumpAndSettle();
 
-    await tester.tap(find.byKey(const Key('navigation-guide-button')));
+    final Finder product = find.byKey(const Key('product-pulse-pro'));
+    await tester.ensureVisible(product);
+    await tester.pumpAndSettle();
+    await tester.tap(product);
     await tester.pumpAndSettle();
 
-    expect(find.text('Home → Details → Back'), findsOneWidget);
-    expect(find.text('HOW NAVIGATION WORKS'), findsOneWidget);
+    expect(find.byKey(const Key('details-product-name')), findsOneWidget);
+    expect(find.text('Pulse Pro'), findsOneWidget);
+    expect(find.text('Rs. 28999'), findsOneWidget);
+    expect(find.byKey(const Key('details-product-image')), findsOneWidget);
+    expect(find.text('PRODUCT SPECIFICATIONS'), findsOneWidget);
 
-    await tester.pageBack();
+    await tester.ensureVisible(find.byKey(const Key('product-back-button')));
+    await tester.tap(find.byKey(const Key('product-back-button')));
     await tester.pumpAndSettle();
-    expect(find.text('Selected work'), findsOneWidget);
+
+    expect(find.text('Designed for focus'), findsOneWidget);
   });
 
   testWidgets('Profile tab renders existing portfolio and theme toggle works',

@@ -140,14 +140,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   children: <Widget>[
                     ListTile(
                       leading: _SettingIcon(icon: Icons.route_outlined),
-                      title: Text('DevFolio · Week 5'),
-                      subtitle: Text('Navigation and multiple screens'),
+                      title: Text('DevFolio · Week 6'),
+                      subtitle: Text('Lists, grids and reusable widgets'),
                     ),
                     Divider(height: 1),
                     ListTile(
                       leading: _SettingIcon(icon: Icons.code_rounded),
                       title: Text('Built with Flutter & Dart'),
-                      subtitle: Text('Version 1.5.0'),
+                      subtitle: Text('Version 1.6.0'),
                     ),
                   ],
                 ),

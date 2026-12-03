@@ -70,7 +70,7 @@ class _Ticker extends StatelessWidget {
       child: const FittedBox(
         fit: BoxFit.scaleDown,
         child: Text(
-          'WEEK 05  ·  NAVIGATION  ·  MULTIPLE SCREENS  ·  DATA PASSING',
+          'WEEK 06  ·  LISTS  ·  GRIDS  ·  REUSABLE WIDGETS',
           maxLines: 1,
           style: TextStyle(
             color: AppColors.white,
@@ -112,7 +112,7 @@ class _Footer extends StatelessWidget {
             ),
           ),
           Text(
-            'M. RAFFAY  ·  GDG APP TEAM  ·  WEEK 5',
+            'M. RAFFAY  ·  GDG APP TEAM  ·  WEEK 6',
             style: TextStyle(
               color: Color(0xFF9C9C9C),
               fontSize: 10,

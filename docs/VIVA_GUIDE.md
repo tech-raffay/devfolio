@@ -2,14 +2,14 @@
 
 ## 60-second demo flow
 
-1. **Open with the goal:** “DevFolio began as my personal profile and now demonstrates Week 5 navigation with a complete multi-screen experience.”
-2. **Show Home:** Point out the project cards and bottom navigation.
-3. **Open a project:** Explain that `Navigator.pushNamed()` opens `/project-details` and passes the selected `DeveloperProject` object.
-4. **Return from Details:** The button calls `Navigator.pop()` to remove the current route.
-5. **Show the navigation guide:** This screen demonstrates direct `Navigator.push()` with `MaterialPageRoute`.
-6. **Open Profile:** Show the avatar, About, Skills, and Contact sections retained from Weeks 1 and 2.
-7. **Open Settings:** Toggle a switch to explain local `StatefulWidget` state, then toggle the theme.
-8. **Close with structure:** Models, screens, themes, and reusable widgets are separated so each file has one clear job.
+1. **Open with the goal:** “For Week 6, I extended DevFolio with a dynamic product catalog built from reusable widgets.”
+2. **Show the catalog:** Explain that `GridView.builder` creates cards from a `List<Product>`.
+3. **Switch to list view:** The same product data is rendered through `ListView.builder` and a second reusable card.
+4. **Favorite a product:** Explain that a `Set<String>` stores favorite IDs and `setState()` updates the screen.
+5. **Open a product:** `Navigator.pushNamed()` passes the selected Product object to Product Details.
+6. **Show the model:** `Product.fromMap()` converts each item in `List<Map<String, Object>>` into a typed object.
+7. **Open Profile and Settings:** Show that previous-week functionality remains integrated.
+8. **Close with structure:** Data, models, screens and reusable widgets each have one clear responsibility.
 
 ## Likely viva questions
 
@@ -51,6 +51,21 @@ It shows only the selected page but keeps the other tab widgets alive, so their 
 
 **Where is `setState()` used in Week 5?**  
 It updates the selected bottom-tab index, the global light/dark theme choice, and the local switches on the Settings screen.
+
+**Why use `GridView.builder` instead of writing every card manually?**  
+It builds only the widgets requested by the data list and avoids repeated card code. Adding a product to the list automatically adds another card.
+
+**What is a model class?**  
+`Product` groups related fields such as name, price, image and description into one clear Dart object.
+
+**Where did you use `List<Map>` and `List.map`?**  
+`productRecords` is a `List<Map<String, Object>>`. Its `.map(Product.fromMap)` call converts every Map into a Product object.
+
+**How are the cards reusable?**  
+`ProductCard` receives a Product, favorite state and callback functions through constructor parameters. The widget design stays the same while its content changes.
+
+**How does the responsive grid work?**  
+A `LayoutBuilder` checks the available width and chooses one, two or three columns before creating the `SliverGridDelegate`.
 
 ## Code concepts to be ready to explain
 
