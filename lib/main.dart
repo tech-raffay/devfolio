@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'screens/profile_screen.dart';
+import 'screens/main_navigation_screen.dart';
+import 'screens/project_details_screen.dart';
 import 'theme/app_theme.dart';
 
 /// Every Flutter application starts in [main].
@@ -34,10 +35,15 @@ class _DevFolioAppState extends State<DevFolioApp> {
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       themeMode: _isDarkMode ? ThemeMode.dark : ThemeMode.light,
-      home: ProfileScreen(
-        isDarkMode: _isDarkMode,
-        onThemeToggle: _toggleTheme,
-      ),
+      initialRoute: '/',
+      routes: <String, WidgetBuilder>{
+        '/': (BuildContext context) => MainNavigationScreen(
+              isDarkMode: _isDarkMode,
+              onThemeToggle: _toggleTheme,
+            ),
+        ProjectDetailsScreen.routeName: (BuildContext context) =>
+            const ProjectDetailsScreen(),
+      },
     );
   }
 }

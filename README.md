@@ -1,11 +1,11 @@
 <h1 align="center">DevFolio</h1>
 
 <p align="center">
-  A responsive Flutter developer portfolio built for the <strong>GDG App Development Team — Week 1 and Week 2 assignments</strong>.
+  A responsive, multi-screen Flutter developer portfolio built for the <strong>GDG App Development Team — Weeks 1, 2 and 5</strong>.
 </p>
 
 <p align="center">
-  <strong>Flutter & Dart</strong> · Responsive UI · Light & Dark Themes · Beginner Friendly
+  <strong>Flutter & Dart</strong> · Multi-Screen Navigation · Light & Dark Themes · Beginner Friendly
 </p>
 
 ## App preview
@@ -13,15 +13,25 @@
 ### Light theme
 
 <p align="center">
-  <img src="report/screenshots/devfolio-mobile-home.png" width="360" alt="DevFolio light theme profile screen">
-  <img src="report/screenshots/devfolio-mobile-contact.png" width="360" alt="DevFolio light theme contact screen">
+  <img src="report/screenshots/devfolio-week5-home.png" width="360" alt="DevFolio Week 5 home screen">
+  <img src="report/screenshots/devfolio-week5-details.png" width="360" alt="DevFolio Week 5 project details screen">
+</p>
+
+<p align="center">
+  <img src="report/screenshots/devfolio-week5-profile.png" width="360" alt="DevFolio Week 5 profile screen">
+  <img src="report/screenshots/devfolio-week5-settings.png" width="360" alt="DevFolio Week 5 settings screen">
 </p>
 
 ### Dark theme
 
 <p align="center">
-  <img src="report/screenshots/devfolio-mobile-home-dark.png" width="360" alt="DevFolio dark theme profile screen">
-  <img src="report/screenshots/devfolio-mobile-contact-dark.png" width="360" alt="DevFolio dark theme contact screen">
+  <img src="report/screenshots/devfolio-week5-home-dark.png" width="360" alt="DevFolio Week 5 dark home screen">
+  <img src="report/screenshots/devfolio-week5-details-dark.png" width="360" alt="DevFolio Week 5 dark project details screen">
+</p>
+
+<p align="center">
+  <img src="report/screenshots/devfolio-week5-profile-dark.png" width="360" alt="DevFolio Week 5 dark profile screen">
+  <img src="report/screenshots/devfolio-week5-settings-dark.png" width="360" alt="DevFolio Week 5 dark settings screen">
 </p>
 
 DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a portfolio-quality interface.
@@ -38,6 +48,9 @@ DevFolio uses beginner-friendly Flutter and Dart concepts while presenting a por
 - Unit and widget tests
 - Natural examples of every required Week 1 Dart concept
 - Explicit Week 2 layout practice with `Card`, `CircleAvatar`, `Flexible`, and nested responsive widgets
+- Week 5 Home, Details, Profile, and Settings screens
+- `Navigator.push()`, `Navigator.pushNamed()`, `Navigator.pop()`, and route data passing
+- Working `NavigationBar` and stateful settings switches
 
 ## Run the project
 
@@ -82,7 +95,12 @@ lib/
 ├── main.dart                         # main(), runApp(), app theme state
 ├── data/profile_data.dart            # Editable profile, skills, and contact data
 ├── learning/week_one_examples.dart   # Dart variables, operators, decisions, loops
-├── screens/profile_screen.dart       # Scaffold, AppBar, scrollable page layout
+├── data/project_data.dart            # Project model and sample project list
+├── screens/main_navigation_screen.dart # App shell and bottom navigation
+├── screens/home_screen.dart          # Project list and direct navigation example
+├── screens/project_details_screen.dart # Named route and received project data
+├── screens/profile_screen.dart       # Existing scrollable portfolio
+├── screens/settings_screen.dart      # Working stateful preferences
 ├── theme/app_theme.dart              # Dark/light colors and component themes
 └── widgets/                          # Small reusable page sections
 ```
@@ -115,6 +133,7 @@ The image is cropped with `BoxFit.cover`, so a centered square portrait works be
 
 - [Week 1 topic mapping](docs/WEEK1_MAPPING.md)
 - [Week 2 widget and layout mapping](docs/WEEK2_MAPPING.md)
+- [Week 5 navigation mapping](docs/WEEK5_MAPPING.md)
 - [Short presentation and viva guide](docs/VIVA_GUIDE.md)
 
 ## Dependency choice
